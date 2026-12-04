@@ -4,22 +4,23 @@
     "url": "https://www.rapidcow.org/",
     "icon": "https://icons.duckduckgo.com/ip3/www.rapidcow.org.ico",
     "slug": "www-rapidcow-org",
-    "status": "up",
+    "status": "down",
     "uptime": "98.41%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.41%",
     "time": 275,
     "timeDay": 273,
-    "timeWeek": 243,
-    "timeMonth": 248,
+    "timeWeek": 244,
+    "timeMonth": 247,
     "timeYear": 275,
     "dailyMinutesDown": {
       "2026-08-03": 483,
       "2026-08-02": 1440,
       "2026-08-01": 1440,
-      "2026-07-31": 989
+      "2026-07-31": 989,
+      "2026-12-04": 1
     }
   },
   {
@@ -28,15 +29,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www-auth.rapidcow.org.ico",
     "slug": "www-auth-rapidcow-org",
     "status": "down",
-    "uptime": "84.22%",
-    "uptimeDay": "88.67%",
-    "uptimeWeek": "98.38%",
-    "uptimeMonth": "96.23%",
-    "uptimeYear": "84.22%",
+    "uptime": "84.01%",
+    "uptimeDay": "40.19%",
+    "uptimeWeek": "91.46%",
+    "uptimeMonth": "94.64%",
+    "uptimeYear": "84.01%",
     "time": 3524,
     "timeDay": 10561,
-    "timeWeek": 3863,
-    "timeMonth": 3377,
+    "timeWeek": 4205,
+    "timeMonth": 3185,
     "timeYear": 3524,
     "dailyMinutesDown": {
       "2026-05-29": 36,
@@ -100,7 +101,8 @@
       "2026-11-21": 215,
       "2026-11-20": 1221,
       "2026-11-23": 53,
-      "2026-12-03": 163
+      "2026-12-04": 601,
+      "2026-12-03": 261
     }
   },
   {
@@ -116,8 +118,8 @@
     "uptimeYear": "99.38%",
     "time": 206,
     "timeDay": 132,
-    "timeWeek": 189,
-    "timeMonth": 165,
+    "timeWeek": 196,
+    "timeMonth": 168,
     "timeYear": 206,
     "dailyMinutesDown": {
       "2026-05-27": 1294,
@@ -137,8 +139,8 @@
     "uptimeYear": "99.97%",
     "time": 256,
     "timeDay": 147,
-    "timeWeek": 178,
-    "timeMonth": 204,
+    "timeWeek": 185,
+    "timeMonth": 206,
     "timeYear": 256,
     "dailyMinutesDown": {
       "2026-11-03": 82
@@ -150,15 +152,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/ftp.rapidcow.org.ico",
     "slug": "ftp-rapidcow-org",
     "status": "down",
-    "uptime": "62.85%",
+    "uptime": "62.69%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "62.85%",
+    "uptimeYear": "62.69%",
     "time": 210,
     "timeDay": 225,
-    "timeWeek": 143,
-    "timeMonth": 149,
+    "timeWeek": 132,
+    "timeMonth": 146,
     "timeYear": 210,
     "dailyMinutesDown": {
       "2026-05-29": 36,
@@ -166,7 +168,8 @@
       "2026-08-02": 1440,
       "2026-08-01": 1440,
       "2026-07-31": 989,
-      "2026-12-03": 1343,
+      "2026-12-04": 601,
+      "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
@@ -242,16 +245,16 @@
     "url": "https://ns1.rapidcow.net/",
     "icon": "https://icons.duckduckgo.com/ip3/ns1.rapidcow.net.ico",
     "slug": "ns1-rapidcow-net",
-    "status": "up",
-    "uptime": "95.42%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "95.43%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "95.42%",
+    "uptimeYear": "95.43%",
     "time": 176,
     "timeDay": 243,
-    "timeWeek": 185,
-    "timeMonth": 195,
+    "timeWeek": 169,
+    "timeMonth": 189,
     "timeYear": 176,
     "dailyMinutesDown": {
       "2026-05-29": 35,
@@ -265,7 +268,8 @@
       "2026-08-03": 483,
       "2026-08-02": 1440,
       "2026-08-01": 1440,
-      "2026-07-31": 988
+      "2026-07-31": 988,
+      "2026-12-04": 0
     }
   },
   {
@@ -281,8 +285,8 @@
     "uptimeYear": "99.13%",
     "time": 166,
     "timeDay": 117,
-    "timeWeek": 132,
-    "timeMonth": 147,
+    "timeWeek": 142,
+    "timeMonth": 146,
     "timeYear": 166,
     "dailyMinutesDown": {
       "2026-05-31": 88,
@@ -305,23 +309,24 @@
     "url": "https://www.endfindme.com/",
     "icon": "https://icons.duckduckgo.com/ip3/www.endfindme.com.ico",
     "slug": "school-site",
-    "status": "up",
+    "status": "down",
     "uptime": "98.40%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.40%",
     "time": 188,
     "timeDay": 270,
-    "timeWeek": 181,
-    "timeMonth": 206,
+    "timeWeek": 171,
+    "timeMonth": 203,
     "timeYear": 188,
     "dailyMinutesDown": {
       "2026-05-29": 35,
       "2026-08-03": 483,
       "2026-08-02": 1440,
       "2026-08-01": 1440,
-      "2026-07-31": 988
+      "2026-07-31": 988,
+      "2026-12-04": 0
     }
   },
   {
@@ -337,8 +342,8 @@
     "uptimeYear": "100.00%",
     "time": 352,
     "timeDay": 358,
-    "timeWeek": 366,
-    "timeMonth": 368,
+    "timeWeek": 348,
+    "timeMonth": 354,
     "timeYear": 352,
     "dailyMinutesDown": {}
   },
@@ -356,7 +361,7 @@
     "time": 237,
     "timeDay": 57,
     "timeWeek": 123,
-    "timeMonth": 107,
+    "timeMonth": 109,
     "timeYear": 237,
     "dailyMinutesDown": {
       "2026-06-05": 575
